@@ -4,7 +4,7 @@
     .ascii { fill: #c9d1d9; font-size: 7.087087087087087px; font-weight: 700; }
     .info { font-size: 19px; }
     .bar { font-size: 10.66px; }
-    .legend { font-size: 16.93px; }
+    .legend { font-size: 14.41px; }
     .key { fill: #ffa657; }
     .val { fill: #a5d6ff; }
     .dots { fill: #616e7f; }
@@ -13,6 +13,7 @@
     .lang1 { fill: #3572A5; }
     .lang2 { fill: #f1e05a; }
     .lang3 { fill: #563d7c; }
+    .lang4 { fill: #e34c26; }
     </style>
 <rect width="100%" height="100%" rx="15" fill="#161b22"/>
 <text x="10" y="88.4" class="ascii" xml:space="preserve">                                                                                                               </text>
@@ -104,6 +105,6 @@
 <text x="492.0" y="589.1" class="info" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="rule">:</tspan><tspan class="dots"> ............................................... </tspan><tspan class="val">5</tspan></text>
 <text x="492.0" y="613.8" class="info" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Stars</tspan><tspan class="rule">:</tspan><tspan class="dots"> ............................................... </tspan><tspan class="val">0</tspan></text>
 <text x="492.0" y="638.5" class="info" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Followers</tspan><tspan class="rule">:</tspan><tspan class="dots"> ........................................... </tspan><tspan class="val">6</tspan></text>
-<text x="492.0" y="663.2" class="info" xml:space="preserve"><tspan class="bar lang0">||||||||||||||||||||||||||||||||||||||||||||||||||||||||</tspan><tspan class="bar lang1">||||||||||||||||||||||||||||||||||||</tspan><tspan class="bar lang2">|||||||</tspan><tspan class="bar lang3">|</tspan></text>
-<text x="492.0" y="687.9" class="info" xml:space="preserve"><tspan class="lang0 legend">■ </tspan><tspan class="val legend">Jupyter Notebook 56%</tspan><tspan class="dots legend">  </tspan><tspan class="lang1 legend">■ </tspan><tspan class="val legend">Python 36%</tspan><tspan class="dots legend">  </tspan><tspan class="lang2 legend">■ </tspan><tspan class="val legend">JavaScript 7%</tspan><tspan class="dots legend">  </tspan><tspan class="lang3 legend">■ </tspan><tspan class="val legend">CSS 1%</tspan></text>
+<text x="492.0" y="663.2" class="info" xml:space="preserve"><tspan class="bar lang0">|||||||||||||||||||||||||||||||||||||||||||||||||||||||</tspan><tspan class="bar lang1">||||||||||||||||||||||||||||||||||||</tspan><tspan class="bar lang2">|||||||</tspan><tspan class="bar lang3">|</tspan><tspan class="bar lang4">|</tspan></text>
+<text x="492.0" y="687.9" class="info" xml:space="preserve"><tspan class="lang0 legend">■ </tspan><tspan class="val legend">Jupyter Notebook 55%</tspan><tspan class="dots legend">  </tspan><tspan class="lang1 legend">■ </tspan><tspan class="val legend">Python 36%</tspan><tspan class="dots legend">  </tspan><tspan class="lang2 legend">■ </tspan><tspan class="val legend">JavaScript 7%</tspan><tspan class="dots legend">  </tspan><tspan class="lang3 legend">■ </tspan><tspan class="val legend">CSS 1%</tspan><tspan class="dots legend">  </tspan><tspan class="lang4 legend">■ </tspan><tspan class="val legend">HTML 1%</tspan></text>
 </svg>
