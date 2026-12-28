@@ -26,7 +26,7 @@ INFO = [
     ("kv", "Hobbies.Computer", "Gaming, Learning stuff"),
     ("kv", "Hobbies.Real", "Mountaineering, Heraldry, Tabletop RPG"),
     ("kv", "Hobbies.Other", "Genealogy, Medieval History, Space"),
-    ("kv", "Fav.MarvelHero", "Silver Surfer"),
+    ("kv", "Fav.MarvelHero", "Silver Surfer :)"),
     ("blank", "", ""),
     ("section", "Contact", ""),
     ("kv", "Email.Personal", "phcmlima@gmail.com"),
